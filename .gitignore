@@ -1,0 +1,72 @@
+# .aider*
+
+# # Project-related files
+
+# # Run logs
+# backend/run_logs/*
+
+# # Weird Docker setup related files
+# backend/backend/*
+
+# # Env vars
+# frontend/.env.local
+# .env
+
+# # Mac files
+# .DS_Store
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+
+# Logs
+logs
+*.log
+*.tmp
+*.swp
+*.pid
+*.seed
+*.pid.lock
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Docker
+*.docker
+*.dockerfile
+docker-compose.override.yml
+
+# Misc
+*.tgz
+*.zip
+*.tar
+*.gz
+
+# Local testing
+Testing/
